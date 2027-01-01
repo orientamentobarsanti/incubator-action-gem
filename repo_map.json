@@ -1,0 +1,47 @@
+{
+  "project": "incubator-action-gem",
+  "summary": "Repository incubator-action-gem",
+  "files": {
+    "README.md": {
+      "role": "Da descrivere: README.md",
+      "features": [],
+      "exports": []
+    },
+    "docs/sync-repo-map.md": {
+      "role": "Da descrivere: sync-repo-map.md",
+      "features": [],
+      "exports": []
+    },
+    "script.js": {
+      "role": "Da descrivere: script.js",
+      "features": [],
+      "exports": []
+    },
+    "scripts/enrich_repo_map.py": {
+      "role": "Da descrivere: enrich_repo_map.py",
+      "features": [
+        "scripts"
+      ],
+      "exports": [
+        "is_quota_or_limit_error",
+        "call_with_503_retry",
+        "summarize_file",
+        "count_pending",
+        "save_map",
+        "main"
+      ]
+    },
+    "scripts/generate_repo_map.py": {
+      "role": "Da descrivere: generate_repo_map.py",
+      "features": [
+        "scripts"
+      ],
+      "exports": [
+        "should_ignore",
+        "extract_exports",
+        "infer_features",
+        "main"
+      ]
+    }
+  }
+}
